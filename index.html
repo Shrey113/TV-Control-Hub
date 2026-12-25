@@ -1,1469 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="night">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet" />
-
-    <!-- SEO Meta Tags -->
-    <title>TV Control Hub - Control Your Smart TV & Android TV Remote App</title>
-    <meta name="description"
-        content="Free Android TV remote control app. Control smart TVs, Chromecast & Google TV from your phone. No ads, no login, 100% private. Auto-discovery, cast media & full remote control.">
-    <meta name="keywords"
-        content="Android TV remote, smart TV control, TV remote app, Chromecast control, Google TV remote, Android TV app, TV control hub, remote control app, cast to TV, smart TV remote, free TV remote, Android remote control">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TV Control Hub - Android TV remote, mouse, casting and mirroring app</title>
+    <meta name="description" content="Free Android app that turns your phone into the remote for Android TV and Google TV. Mouse, photos and videos, screen mirroring, sound and TV apps. No ads, no login.">
+    <meta name="keywords" content="Android TV remote, smart TV control, TV remote app, Chromecast control, Google TV remote, Android TV app, TV control hub, remote control app, cast to TV, screen mirroring, TV mouse, free TV remote">
     <meta name="author" content="Shrey113">
     <meta name="robots" content="index, follow">
-    <meta name="language" content="English">
-    <meta name="revisit-after" content="7 days">
+    <link rel="canonical" href="https://shrey113.github.io/TV-Control-Hub/">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://github.com/Shrey113/TV-Control-Hub">
-    <meta property="og:title" content="TV Control Hub - Free Smart TV Remote Control App">
-    <meta property="og:description"
-        content="Control your Android TV, Chromecast & smart TVs from your phone. Fast, secure, and completely private. No ads, no login required.">
-    <meta property="og:image" content="./Data/App%20icon.png">
+    <meta property="og:url" content="https://shrey113.github.io/TV-Control-Hub/">
+    <meta property="og:title" content="TV Control Hub - your phone is the TV remote">
+    <meta property="og:description" content="Remote, mouse, photos, videos, mirroring and sound for Android TV and Google TV. Free, no ads, no login.">
+    <meta property="og:image" content="https://shrey113.github.io/TV-Control-Hub/Data/App%20icon.png">
+    <meta name="twitter:card" content="summary">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://github.com/Shrey113/TV-Control-Hub">
-    <meta property="twitter:title" content="TV Control Hub - Free Smart TV Remote Control App">
-    <meta property="twitter:description"
-        content="Control your Android TV, Chromecast & smart TVs from your phone. Fast, secure, and completely private.">
-    <meta property="twitter:image" content="./Data/App%20icon.png">
-
-    <!-- Favicons & App Icons -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="icon" type="image/png" sizes="192x192" href="./Data/App%20icon.png">
+    <link rel="icon" type="image/x-icon" href="Data/favicon.ico">
+    <link rel="icon" type="image/png" sizes="480x480" href="Data/App%20icon.png">
+    <link rel="apple-touch-icon" href="Data/App%20icon.png">
     <link rel="manifest" href="manifest.json">
-    <link rel="apple-touch-icon" href="./Data/App%20icon.png">
+    <meta name="theme-color" content="#0e1211">
 
-    <!-- Theme Color -->
-    <meta name="theme-color" content="#6366F1">
-    <meta name="msapplication-TileColor" content="#6366F1">
-    <meta name="msapplication-TileImage" content="./Data/App%20icon.png">
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://github.com/Shrey113/TV-Control-Hub">
-
-    <!-- Schema.org JSON-LD for Google Search -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "TV Control Hub",
-      "headline": "Free Universal TV Remote App for Android",
-      "image": "https://raw.githubusercontent.com/Shrey113/TV-Control-Hub/main/Data/App%20icon.png",
-      "author": {
-        "@type": "Person",
-        "name": "Shrey113",
-        "url": "https://github.com/Shrey113"
-      },
-      "genre": "Utilities",
-      "operatingSystem": "Android",
+      "description": "Remote, mouse, casting and mirroring for Android TV and Google TV",
+      "image": "https://shrey113.github.io/TV-Control-Hub/Data/App%20icon.png",
+      "url": "https://shrey113.github.io/TV-Control-Hub/",
+      "author": { "@type": "Person", "name": "Shrey113", "url": "https://github.com/Shrey113" },
+      "operatingSystem": "Android 8.0 or newer",
       "applicationCategory": "UtilitiesApplication",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
-      },
-      "ratingValue": "4.8",
-      "reviewCount": "1250",
-      "featureList": "Android TV Remote, Chromecast Support, No Ads, Privacy Focused, Dark Mode",
-      "screenshot": "https://raw.githubusercontent.com/Shrey113/TV-Control-Hub/main/Data/App%20icon.png"
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
     }
     </script>
 
-    <!-- Stylesheet -->
-    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Figtree:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script>try { document.documentElement.dataset.theme = localStorage.getItem('room') === 'day' ? 'day' : 'night' } catch { }</script>
 </head>
 
-<style>
-    /* ===================================
-   TV Control Hub - Professional Monochrome
-   High-Fidelity Black & White Design System
-   =================================== */
-
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-
-    :root {
-        /* Premium Light Mode System */
-        --bg-main: #FFFFFF;
-        --bg-surface: #FAFBFF;
-        /* Very soft cool white */
-        --bg-card: #FFFFFF;
-
-        /* Refined Typography (Dark Navy/Charcoal) */
-        --text-primary: #1E293B;
-        --text-secondary: #475569;
-        --text-tertiary: #94A3B8;
-
-        --border-color: #E2E8F0;
-        --border-hover: #1E293B;
-
-        /* Accents & Gradients */
-        --accent-primary: #1E293B;
-        --accent-inverse: #FFFFFF;
-        --accent-glow: 0 4px 12px rgba(30, 41, 59, 0.1);
-        --primary-gradient: linear-gradient(135deg, #1E293B 0%, #334155 100%);
-
-        /* Depth & Shadows - Subtle & Premium */
-        --shadow-sm: 0 1px 2px rgba(30, 41, 59, 0.05);
-        --shadow-md: 0 4px 6px -1px rgba(30, 41, 59, 0.08), 0 2px 4px -1px rgba(30, 41, 59, 0.04);
-        --shadow-lg: 0 12px 24px -4px rgba(30, 41, 59, 0.1), 0 6px 12px -4px rgba(30, 41, 59, 0.05);
-
-        --radius-sm: 8px;
-        --radius-md: 16px;
-        --radius-lg: 24px;
-        --radius-full: 9999px;
-
-        --spacing-xs: 0.5rem;
-        --spacing-sm: 1rem;
-        --spacing-md: 2rem;
-        --spacing-lg: 4rem;
-        --spacing-xl: 6rem;
-        --spacing-2xl: 8rem;
-
-        --transition-fast: 0.2s cubic-bezier(0.25, 1, 0.5, 1);
-        --transition-base: 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-        /* Polished ease-out */
-    }
-
-    /* Dark Mode Overrides - Premium & Layered */
-    [data-theme="dark"] {
-        --bg-main: #0B0F14;
-        /* Deep layered dark */
-        --bg-surface: #111821;
-        /* Slightly lighter surface */
-        --bg-card: rgba(22, 30, 41, 0.6);
-        /* Glass-like card surface */
-
-        --text-primary: #EAEAEA;
-        /* Off-white for better eye comfort */
-        --text-secondary: #94A3B8;
-        --text-tertiary: #64748B;
-
-        --border-color: rgba(255, 255, 255, 0.08);
-        --border-hover: rgba(59, 130, 246, 0.4);
-
-        /* Soft Blue/Green Glow Accents */
-        --accent-primary: #3B82F6;
-        --accent-inverse: #FFFFFF;
-        --accent-glow: 0 0 20px rgba(59, 130, 246, 0.25);
-        --primary-gradient: linear-gradient(135deg, #3B82F6, #10B981);
-
-        --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
-        --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.3);
-        --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.4);
-    }
-
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
-
-    html {
-        scroll-behavior: smooth;
-    }
-
-    body {
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-        background-color: var(--bg-main);
-        color: var(--text-primary);
-        line-height: 1.6;
-        overflow-x: hidden;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-        transition: background-color 0.3s ease, color 0.3s ease;
-    }
-
-    /* ===== NAVIGATION BAR ===== */
-    .navbar {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-        padding: 1.5rem 0;
-        transition: all var(--transition-base);
-        background: transparent;
-    }
-
-    .navbar.scrolled {
-        background: rgba(255, 255, 255, 0.85);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
-        border-bottom: 1px solid var(--border-color);
-        padding: 1rem 0;
-        box-shadow: var(--shadow-sm);
-    }
-
-    [data-theme="dark"] .navbar.scrolled {
-        background: rgba(11, 15, 20, 0.75);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    }
-
-    .nav-container {
-        max-width: 1400px;
-        margin: 0 auto;
-        padding: 0 var(--spacing-md);
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-
-    .nav-logo {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        font-weight: 700;
-        font-size: 1.1rem;
-        color: var(--text-primary);
-        z-index: 1001;
-        letter-spacing: -0.01em;
-    }
-
-    .nav-links {
-        display: flex;
-        align-items: center;
-        gap: 2.5rem;
-    }
-
-    .nav-link {
-        color: var(--text-secondary);
-        text-decoration: none;
-        font-weight: 500;
-        font-size: 0.95rem;
-        transition: color var(--transition-fast);
-        position: relative;
-    }
-
-    .nav-link::after {
-        content: '';
-        position: absolute;
-        bottom: -2px;
-        left: 0;
-        width: 0;
-        height: 2px;
-        background: var(--text-primary);
-        transition: width var(--transition-base);
-        border-radius: 2px;
-    }
-
-    .nav-link:hover::after {
-        width: 100%;
-    }
-
-    .nav-link:hover {
-        color: var(--text-primary);
-    }
-
-    .btn-nav {
-        padding: 0.6rem 1.25rem !important;
-        font-size: 0.9rem !important;
-    }
-
-    /* Theme Toggle Button */
-    .theme-toggle {
-        background: transparent;
-        border: 1px solid var(--border-color);
-        color: var(--text-primary);
-        width: 40px;
-        height: 40px;
-        border-radius: var(--radius-full);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        transition: all var(--transition-fast);
-    }
-
-    .theme-toggle:hover {
-        background: var(--bg-surface);
-        border-color: var(--text-primary);
-    }
-
-    .nav-toggle {
-        display: none;
-        flex-direction: column;
-        gap: 6px;
-        background: none;
-        border: none;
-        cursor: pointer;
-        padding: 4px;
-        z-index: 1001;
-    }
-
-    .nav-toggle span {
-        width: 24px;
-        height: 2px;
-        background: var(--text-primary);
-        transition: all var(--transition-base);
-    }
-
-    /* ===== HERO SECTION ===== */
-    .hero {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        position: relative;
-        padding: calc(80px + var(--spacing-lg)) var(--spacing-md) var(--spacing-lg);
-        background: var(--bg-main);
-        /* Ambient Glow for Dark Mode */
-        isolation: isolate;
-        /* Light Mode Radial Highlight */
-        background-image: radial-gradient(circle at 50% 10%, rgba(30, 41, 59, 0.03) 0%, transparent 50%);
-    }
-
-    [data-theme="dark"] .hero::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: radial-gradient(circle at 50% 20%, rgba(59, 130, 246, 0.08) 0%, transparent 60%);
-        z-index: -1;
-        pointer-events: none;
-    }
-
-    .hero-content {
-        max-width: 900px;
-        text-align: center;
-        animation: fadeInUp 1s cubic-bezier(0.2, 0.8, 0.2, 1);
-    }
-
-    h1 {
-        font-size: clamp(3rem, 8vw, 5rem);
-        font-weight: 800;
-        margin-bottom: var(--spacing-sm);
-        color: var(--text-primary);
-        line-height: 1.1;
-        letter-spacing: -0.03em;
-    }
-
-    .subtitle {
-        font-size: clamp(1.1rem, 2.5vw, 1.25rem);
-        color: var(--text-secondary);
-        margin-bottom: var(--spacing-md);
-        max-width: 600px;
-        margin-left: auto;
-        margin-right: auto;
-        line-height: 1.6;
-        font-weight: 400;
-    }
-
-    .cta-buttons {
-        display: flex;
-        gap: var(--spacing-sm);
-        justify-content: center;
-        flex-wrap: wrap;
-        margin-bottom: var(--spacing-lg);
-    }
-
-    .btn {
-        padding: 16px 36px;
-        border-radius: var(--radius-full);
-        font-weight: 600;
-        font-size: 1rem;
-        text-decoration: none;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        transition: all var(--transition-base);
-        border: 1px solid transparent;
-        cursor: pointer;
-        letter-spacing: -0.01em;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .btn-primary {
-        background: var(--primary-gradient);
-        color: #FFFFFF;
-        box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .btn-primary:hover {
-        transform: translateY(-2px) scale(1.02);
-        box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
-    }
-
-    .btn-secondary {
-        background: rgba(255, 255, 255, 0.02);
-        color: var(--text-primary);
-        border: 1px solid var(--border-color);
-    }
-
-    .btn-secondary:hover {
-        border-color: var(--text-primary);
-        background: var(--bg-surface);
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .btn-large {
-        padding: 20px 48px;
-        font-size: 1.1rem;
-    }
-
-    /* Scroll Indicator */
-    .scroll-indicator {
-        position: absolute;
-        bottom: 40px;
-        left: 50%;
-        transform: translateX(-50%);
-        animation: bounce 2s infinite;
-        opacity: 0.4;
-        color: var(--text-primary);
-    }
-
-    /* ===== COMPATIBILITY SECTION ===== */
-    .compatibility {
-        padding: var(--spacing-lg) var(--spacing-md);
-        background: var(--bg-surface);
-        border-top: 1px solid var(--border-color);
-        border-bottom: 1px solid var(--border-color);
-    }
-
-    .compatibility-label {
-        text-align: center;
-        color: var(--text-secondary);
-        font-size: 0.85rem;
-        margin-bottom: var(--spacing-md);
-        text-transform: uppercase;
-        letter-spacing: 0.15em;
-        font-weight: 600;
-    }
-
-    .compatibility-logos {
-        display: flex;
-        justify-content: center;
-        gap: var(--spacing-md);
-        flex-wrap: wrap;
-    }
-
-    .compat-badge {
-        padding: 12px 28px;
-        background: var(--bg-card);
-        /* White on Off-White Surface for lift */
-        border: 1px solid var(--border-color);
-        border-radius: var(--radius-full);
-        font-weight: 500;
-        color: var(--text-primary);
-        transition: all var(--transition-base);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .compat-badge:hover {
-        border-color: var(--accent-primary);
-        background: var(--bg-card);
-        transform: translateY(-3px);
-        box-shadow: var(--accent-glow);
-    }
-
-    /* ===== FEATURES / WHY CHOOSE US ===== */
-    .why-choose-us {
-        padding: var(--spacing-2xl) var(--spacing-md);
-        background: var(--bg-main);
-    }
-
-    .container {
-        max-width: 1200px;
-        margin: 0 auto;
-    }
-
-    .section-header {
-        text-align: center;
-        margin-bottom: var(--spacing-xl);
-    }
-
-    .section-title {
-        font-size: clamp(2rem, 5vw, 3rem);
-        font-weight: 800;
-        margin-bottom: var(--spacing-sm);
-        letter-spacing: -0.03em;
-        color: var(--text-primary);
-    }
-
-    .section-subtitle {
-        font-size: 1.2rem;
-        color: var(--text-secondary);
-        max-width: 600px;
-        margin: 0 auto;
-        line-height: 1.7;
-    }
-
-    .benefits-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: var(--spacing-md);
-        margin-top: var(--spacing-lg);
-    }
-
-    .benefit-card {
-        background: var(--bg-card);
-        padding: 3rem 2rem;
-        border-radius: var(--radius-md);
-        border: 1px solid var(--border-color);
-        text-align: center;
-        transition: all var(--transition-base);
-        position: relative;
-        overflow: hidden;
-    }
-
-    /* Inner glow for card */
-    .benefit-card::after {
-        content: '';
-        position: absolute;
-        inset: 0;
-        border-radius: var(--radius-md);
-        padding: 1px;
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent);
-        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-        -webkit-mask-composite: xor;
-        mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-        mask-composite: exclude;
-        pointer-events: none;
-    }
-
-    .benefit-card svg {
-        color: var(--text-primary);
-        width: 48px;
-        /* Enforce premium presence */
-        height: 48px;
-        margin-bottom: var(--spacing-sm);
-        transition: transform var(--transition-base);
-    }
-
-    [data-theme="dark"] .benefit-card svg {
-        color: #FFFFFF;
-        filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.3));
-    }
-
-    .benefit-card h3 {
-        font-size: 1.25rem;
-        font-weight: 700;
-        margin-bottom: var(--spacing-xs);
-        color: var(--text-primary);
-    }
-
-    .benefit-card p {
-        color: var(--text-secondary);
-        line-height: 1.7;
-    }
-
-    .benefit-card:hover {
-        transform: translateY(-6px);
-        border-color: var(--border-hover);
-        box-shadow: var(--shadow-lg);
-        /* Increased depth for light mode */
-        background: var(--bg-surface);
-        /* Gentle tint change */
-    }
-
-    .benefit-card:hover svg {
-        transform: scale(1.1);
-    }
-
-
-    /* ===== HOW TO USE SECTION ===== */
-    .how-to-use {
-        padding: var(--spacing-2xl) var(--spacing-md);
-        background: var(--bg-surface);
-        border-top: 1px solid var(--border-color);
-        border-bottom: 1px solid var(--border-color);
-    }
-
-    .steps-container {
-        max-width: 900px;
-        margin: var(--spacing-lg) auto 0;
-        position: relative;
-    }
-
-    /* Vertical flow line */
-    .steps-container::before {
-        content: '';
-        position: absolute;
-        left: 23px;
-        top: 24px;
-        bottom: 24px;
-        width: 2px;
-        background: var(--border-color);
-        z-index: 1;
-    }
-
-    .step {
-        display: flex;
-        gap: var(--spacing-md);
-        margin-bottom: var(--spacing-lg);
-        position: relative;
-        align-items: flex-start;
-        z-index: 2;
-        /* Ensure steps sit ABOVE the vertical line */
-    }
-
-    .step-number {
-        min-width: 48px;
-        height: 48px;
-        background: var(--bg-card);
-        /* White background to stand out on Surface */
-        border: 1px solid var(--border-color);
-        color: var(--text-primary);
-        border-radius: var(--radius-full);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 1.1rem;
-        font-weight: 700;
-        flex-shrink: 0;
-        z-index: 2;
-        transition: all var(--transition-base);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .step:hover .step-number {
-        border-color: var(--accent-primary);
-        box-shadow: 0 0 12px rgba(59, 130, 246, 0.4);
-        transform: scale(1.1);
-    }
-
-    [data-theme="dark"] .step-number {
-        background: #0B0F14;
-    }
-
-    .step-content {
-        flex: 1;
-        background: var(--bg-card);
-        padding: 2rem;
-        border-radius: var(--radius-md);
-        border: 1px solid var(--border-color);
-        transition: all var(--transition-base);
-        z-index: 2;
-    }
-
-    .step:hover .step-content {
-        border-color: var(--border-hover);
-        box-shadow: var(--shadow-md);
-        transform: translateX(4px);
-    }
-
-    .step-title {
-        font-size: 1.3rem;
-        font-weight: 700;
-        margin-bottom: 0.5rem;
-        color: var(--text-primary);
-    }
-
-    .step-description {
-        color: var(--text-secondary);
-        line-height: 1.7;
-    }
-
-    /* ===== DOWNLOAD CTA ===== */
-    .download-cta {
-        padding: var(--spacing-2xl) var(--spacing-md);
-        background: linear-gradient(180deg, var(--bg-main) 0%, var(--bg-surface) 100%);
-        text-align: center;
-        border-bottom: 1px solid var(--border-color);
-        position: relative;
-        overflow: hidden;
-    }
-
-    [data-theme="dark"] .download-cta {
-        background: var(--bg-main);
-        /* Keep dark mode simple or let the ::before glow do the work */
-    }
-
-    [data-theme="dark"] .download-cta::before {
-        content: '';
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        width: 100%;
-        height: 100%;
-        background: radial-gradient(circle at center, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
-        pointer-events: none;
-    }
-
-    .cta-content h2 {
-        font-size: clamp(2rem, 5vw, 3.5rem);
-        font-weight: 800;
-        margin-bottom: var(--spacing-sm);
-        letter-spacing: -0.02em;
-    }
-
-    .cta-content p {
-        font-size: 1.25rem;
-        color: var(--text-secondary);
-        margin-bottom: var(--spacing-lg);
-    }
-
-    /* ===== FOOTER ===== */
-    .footer {
-        padding: var(--spacing-xl) var(--spacing-md) var(--spacing-md);
-        background: var(--bg-surface);
-        /* Ensure this uses the new soft cool white */
-        border-top: 1px solid var(--border-color);
-    }
-
-    .footer-content {
-        max-width: 1200px;
-        margin: 0 auto;
-    }
-
-    .footer-main {
-        display: grid;
-        grid-template-columns: 2fr 1fr;
-        gap: var(--spacing-lg);
-        margin-bottom: var(--spacing-lg);
-        padding-bottom: var(--spacing-lg);
-        border-bottom: 1px solid var(--border-color);
-    }
-
-    .footer-logo {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        font-weight: 700;
-        font-size: 1.25rem;
-        color: var(--text-primary);
-        margin-bottom: var(--spacing-sm);
-    }
-
-    .footer-description {
-        color: var(--text-secondary);
-        line-height: 1.7;
-        max-width: 400px;
-    }
-
-    .footer-column h4 {
-        color: var(--text-primary);
-        font-weight: 600;
-        margin-bottom: var(--spacing-sm);
-    }
-
-    .footer-column a {
-        display: block;
-        color: var(--text-secondary);
-        text-decoration: none;
-        margin-bottom: 0.75rem;
-        transition: color var(--transition-fast);
-    }
-
-    .footer-column a:hover {
-        color: var(--text-primary);
-        transform: translateX(4px);
-        text-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
-    }
-
-    .footer-bottom {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: var(--spacing-md);
-    }
-
-    .footer-text {
-        color: var(--text-tertiary);
-        font-size: 0.9rem;
-    }
-
-    .github-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding: 8px 16px;
-        border: 1px solid var(--border-color);
-        border-radius: var(--radius-full);
-        text-decoration: none;
-        font-weight: 500;
-        font-size: 0.9rem;
-        transition: all var(--transition-fast);
-        background: transparent;
-        color: var(--text-primary);
-    }
-
-    .github-link:hover {
-        border-color: var(--text-primary);
-        background: var(--bg-card);
-    }
-
-    /* ===== ANIMATIONS ===== */
-    @keyframes fadeInUp {
-        from {
-            opacity: 0;
-            transform: translateY(20px);
-        }
-
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    }
-
-    @keyframes bounce {
-
-        0%,
-        20%,
-        50%,
-        80%,
-        100% {
-            transform: translateX(-50%) translateY(0);
-        }
-
-        40% {
-            transform: translateX(-50%) translateY(-10px);
-        }
-
-        60% {
-            transform: translateX(-50%) translateY(-5px);
-        }
-    }
-
-    /* ===== SCROLL ANIMATIONS ===== */
-    .fade-in {
-        opacity: 0;
-        transform: translateY(20px);
-        transition: all 0.6s ease;
-    }
-
-    .fade-in.visible {
-        opacity: 1;
-        transform: translateY(0);
-    }
-
-    /* Remove gradient text utility */
-    .gradient-text {
-        background: none;
-        background-clip: unset;
-        -webkit-background-clip: unset;
-        -webkit-text-fill-color: unset;
-        color: var(--text-primary);
-    }
-
-    .scroll-indicator {
-        animation: none;
-    }
-
-    /* Focus States for Keyboard Navigation */
-    a:focus-visible,
-    button:focus-visible {
-        outline: 2px solid var(--text-primary);
-        outline-offset: 3px;
-        border-radius: 4px;
-    }
-
-    /* ===== RESPONSIVE DESIGN ===== */
-    @media (max-width: 768px) {
-        :root {
-            --spacing-lg: 3rem;
-            --spacing-xl: 4rem;
-            --spacing-2xl: 5rem;
-        }
-
-        .nav-links {
-            position: fixed;
-            top: 0;
-            right: -100%;
-            width: 100%;
-            height: 100vh;
-            background: var(--bg-main);
-            backdrop-filter: blur(20px);
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-            gap: 2rem;
-            transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 999;
-            border-left: 1px solid var(--border-color);
-        }
-
-        .nav-links.active {
-            right: 0;
-        }
-
-        .nav-link {
-            font-size: 1.5rem;
-            font-weight: 600;
-        }
-
-        .nav-toggle {
-            display: flex;
-            z-index: 1002;
-        }
-
-        .nav-link::after {
-            display: none;
-        }
-
-        .hero {
-            padding: calc(100px + var(--spacing-md)) var(--spacing-sm) var(--spacing-lg);
-            min-height: 100svh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .hero-content {
-            width: 100%;
-        }
-
-        h1 {
-            font-size: 3rem;
-            line-height: 1.1;
-        }
-
-        .subtitle {
-            font-size: 1.1rem;
-            padding: 0 1rem;
-        }
-
-        .cta-buttons {
-            flex-direction: column;
-            width: 100%;
-            gap: 1rem;
-            padding: 0 1rem;
-        }
-
-        .btn {
-            width: 100%;
-            justify-content: center;
-            padding: 18px 24px;
-            font-size: 1.1rem;
-        }
-
-        .trust-indicators {
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .compatibility {
-            display: none;
-        }
-
-        .features-grid,
-        .benefits-grid {
-            grid-template-columns: 1fr;
-            padding: 0 1rem;
-        }
-
-        .step {
-            flex-direction: column;
-            gap: 1rem;
-            text-align: center;
-            align-items: center;
-        }
-
-        .step::before {
-            display: none;
-        }
-
-        .step-number {
-            margin: 0 auto;
-        }
-
-        .footer-main {
-            grid-template-columns: 1fr;
-            text-align: center;
-        }
-
-        .footer-brand {
-            margin: 0 auto;
-        }
-
-        .footer-logo {
-            justify-content: center;
-        }
-
-        .footer-bottom {
-            flex-direction: column-reverse;
-            gap: 1.5rem;
-            text-align: center;
-            padding-bottom: 2rem;
-        }
-    }
-
-    @media (max-width: 480px) {
-        h1 {
-            font-size: 2rem;
-        }
-
-        .section-title {
-            font-size: 1.75rem;
-        }
-
-        .btn {
-            font-size: 0.95rem;
-            padding: 14px 24px;
-        }
-
-        .btn-large {
-            font-size: 1rem;
-            padding: 16px 32px;
-        }
-    }
-
-    /* ===== PERFORMANCE OPTIMIZATIONS ===== */
-    @media (hover: hover) and (pointer: fine) {
-
-        .feature-card:hover,
-        .benefit-card:hover {
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-    }
-</style>
-
-
 <body>
-    <!-- NAVIGATION BAR -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <img src="./Data/App%20icon.png" alt="TV Control Hub Logo" width="32" height="32"
-                    style="border-radius: 8px;">
-                <span>TV Control Hub</span>
+    <a class="skip" href="#functions">Skip to all functions</a>
+    <header class="bar">
+        <a class="brand" href="#top"><img src="Data/App%20icon.png" alt="" width="32" height="32">TV Control Hub</a>
+        <nav id="links" aria-label="Main">
+            <a href="#functions">Functions</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#why">Why this app</a>
+            <a href="https://github.com/Shrey113/TV-Control-Hub" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <button type="button" class="round" id="lamp" aria-label="Room lights" aria-pressed="false" title="Room lights"><span class="on" data-icon="moon"></span><span class="off" data-icon="sun"></span></button>
+        <a class="btn small" href="https://github.com/Shrey113/TV-Control-Hub/releases/latest" data-download>Download</a>
+        <button type="button" class="round" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><span data-icon="menu"></span></button>
+    </header>
+
+    <main id="top">
+        <div class="tour">
+            <div class="stage" id="stage">
+                <div id="room" role="img" aria-label="A living room in 3D: a TV on a wooden sideboard and a phone running TV Control Hub in front of it"></div>
+                <div id="sheet">
+                    <p class="sheet-top"><strong id="sheet-title"></strong><a id="sheet-need" href="#adb"></a></p>
+                    <p id="sheet-text"></p>
+                    <div id="chips" role="group" aria-label="Functions"></div>
+                </div>
+                <nav id="tabs" aria-label="Functions in the picture"><a href="#remote"><span data-icon="home"></span>Remote</a><a href="#mouse"><span data-icon="mouse"></span>Mouse</a><a href="#play"><span data-icon="play"></span>Play</a><a href="#mirror"><span data-icon="mirror"></span>Mirror</a><a href="#sound"><span data-icon="music"></span>Sound</a><a href="#colors"><span data-icon="color"></span>Colors</a><a href="#apps"><span data-icon="apps"></span>Apps</a></nav>
             </div>
-
-            <div class="nav-links" id="navLinks">
-                <a href="#how-it-works" class="nav-link">How it Works</a>
-                <a href="#why-choose-us" class="nav-link">Why Choose Us</a>
-                <a href="https://github.com/Shrey113/TV-Control-Hub" class="nav-link" target="_blank"
-                    rel="noopener noreferrer">GitHub</a>
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <!-- Sun Icon (for Dark Mode) -->
-                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                    <!-- Moon Icon (for Light Mode) -->
-                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                </button>
-                <a href="#download" class="btn btn-nav btn-primary">Download</a>
+            <div class="steps">
+            <section class="step hero">
+                <div class="panel">
+                    <h1>Your phone runs the whole TV</h1>
+                    <p class="lead">Remote, mouse, photos, films, mirroring and sound for Android TV and Google TV, in one free app</p>
+                    <div class="actions">
+                        <a class="btn" href="https://github.com/Shrey113/TV-Control-Hub/releases/latest" data-download><span data-icon="download"></span>Download the app</a>
+                        <a class="btn quiet" href="#remote">See what it does</a>
+                    </div>
+                    <p class="hint"><span class="not-handy">The phone in the picture works. Press its buttons</span><span class="handy">Press the phone's buttons, drag to look around</span></p>
+                    <div class="keys" role="group" aria-label="Try the remote">
+                        <button type="button" data-act="up">Up</button><button type="button" data-act="down">Down</button><button type="button" data-act="left">Left</button><button type="button" data-act="right">Right</button><button type="button" data-act="ok">OK</button><button type="button" data-act="back">Back</button>
+                    </div>
+                </div>
+            </section>
+            <section class="step" id="remote">
+                <div class="panel">
+                    <h2>Every button of your remote, and a few it never had</h2>
+                    <p class="lead">Press the buttons on the phone in the picture. The TV does what they say.</p>
+                    <ul><li><b>Buttons or swipe</b>A round pad with arrows, or a surface you swipe on</li><li><b>Type and speak</b>Use the phone's keyboard for searches, or just say it</li><li><b>Link</b>Paste a YouTube or web link and it opens on the TV</li></ul>
+                    <p class="needs"><span data-icon="wifi"></span>Works right after pairing</p>
+                </div>
+            </section>
+            <section class="step" id="mouse">
+                <div class="panel">
+                    <h2>A real mouse for the TV</h2>
+                    <p class="lead"><span class="can-hover">Move your pointer over the page.</span><span class="can-touch">Your finger moves the pointer.</span> For apps that were never made for arrow keys.</p>
+                    <ul><li><b>One finger</b>Drag to move, tap to click</li><li><b>Two fingers</b>Drag to scroll, tap to go back</li><li><b>Hold, then drag</b>Moves sliders and maps</li></ul>
+                    <p class="needs"><span data-icon="settings"></span>Needs ADB, <a href="#adb">set up once</a></p>
+                </div>
+            </section>
+            <section class="step" id="play">
+                <div class="panel">
+                    <h2>Your photos and videos, full screen</h2>
+                    <p class="lead">Tap a picture on the phone and it is on the TV. No cable, no upload.</p>
+                    <ul><li><b>Loads ahead</b>The next minutes are already on the TV before you get there</li><li><b>Zoom and turn</b>Pinch a photo on the phone, the TV follows</li><li><b>Run in background</b>Close the app, the film goes on. Pause it from the notification</li></ul>
+                    <p class="needs"><span data-icon="settings"></span>Needs ADB, <a href="#adb">set up once</a></p>
+                </div>
+            </section>
+            <section class="step" id="mirror">
+                <div class="panel">
+                    <h2>Phone to TV, or TV to phone</h2>
+                    <p class="lead">Show your whole screen to the room, or watch and control the TV in your hand.</p>
+                    <ul><li><b>What to send</b>Screen and audio, only the screen, or only the audio</li><li><b>Picture</b>From 580p to 1080p and higher, up to 60 frames a second</li><li><b>The other way</b>The live TV picture on your phone works as a touchpad</li></ul>
+                    <p class="needs"><span data-icon="settings"></span>Needs ADB, <a href="#adb">set up once</a></p>
+                </div>
+            </section>
+            <section class="step" id="sound">
+                <div class="panel">
+                    <h2>The TV becomes your speaker</h2>
+                    <p class="lead">Play music on the phone, hear it from the TV. The room takes on the color of the cover.</p>
+                    <ul><li><b>Song on the TV</b>Artwork, title and progress</li><li><b>TV remote works too</b>Play, pause and skip from the couch</li><li><b>Your choice</b>Off until you switch it on, and it never reads your notifications</li></ul><button type="button" class="btn quiet" data-act="next"><span data-icon="next"></span>Next song</button>
+                    <p class="needs"><span data-icon="settings"></span>Needs ADB, <a href="#adb">set up once</a></p>
+                </div>
+            </section>
+            <section class="step" id="colors">
+                <div class="panel">
+                    <h2>Your colors on the TV</h2>
+                    <p class="lead">Pick two colors for the screens this app shows on the TV. Try one:</p>
+                    <ul></ul><div class="swatches" id="looks"></div>
+                    <p class="needs"><span data-icon="settings"></span>Needs ADB, <a href="#adb">set up once</a></p>
+                </div>
+            </section>
+            <section class="step" id="apps">
+                <div class="panel">
+                    <h2>Your TV's apps, from the phone</h2>
+                    <p class="lead">Tap an app on the phone in the picture to open it on the TV.</p>
+                    <ul><li><b>Open, close, remove</b>The full list of what is installed, with real icons</li><li><b>Install</b>Send an APK from the phone straight to the TV</li><li><b>Files</b>Look through the TV's storage, upload, save and rename</li></ul>
+                    <p class="needs"><span data-icon="settings"></span>Needs ADB, <a href="#adb">set up once</a></p>
+                </div>
+            </section>
             </div>
-
-
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
         </div>
-    </nav>
 
-    <!-- MAIN CONTENT WRAPPER -->
-    <main>
-        <!-- HERO SECTION -->
-        <section class="hero">
-            <div class="hero-content">
-                <h1>
-                    <span class="gradient-text">Control Any Smart TV.</span>
-                </h1>
+        <section class="works" aria-label="Works with">
+            <p>Works with</p>
+            <ul><li>Android TV</li><li>Google TV</li><li>Chromecast</li></ul>
+            <p>Phone with Android 8.0 or newer</p>
+        </section>
 
-
-                <p class="subtitle">
-                    Control your smart TVs from anywhere. Fast, secure, and completely private.
-                </p>
-
-
-                <div class="cta-buttons">
-                    <a href="#download" class="btn btn-primary">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                            <polyline points="7 10 12 15 17 10"></polyline>
-                            <line x1="12" y1="15" x2="12" y2="3"></line>
-                        </svg>
-                        Get Started Free
-                    </a>
-                    <a href="#how-it-works" class="btn btn-secondary">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <polygon points="10 8 16 12 10 16 10 8"></polygon>
-                        </svg>
-                        See How it Works
-                    </a>
+        <section class="wide" id="functions">
+            <div class="head">
+                <h2>All functions</h2>
+                <div class="filter" role="group" aria-label="Show functions">
+                    <button type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" data-filter="pair" aria-pressed="false">After pairing</button>
+                    <button type="button" data-filter="adb" aria-pressed="false">With ADB</button>
                 </div>
-
-
             </div>
-
-            <!-- Scroll Indicator -->
-            <div class="scroll-indicator">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
+            <p class="lead">Pairing takes a minute and gives you the remote. ADB is a switch in the TV's own settings that unlocks the rest</p>
+            <div class="groups">
+                <section class="group"><h3>Remote</h3><dl><div data-needs="pair"><dt>Button pad and swipe pad</dt><dd>Arrows, OK, Back and Home. Change between the two in the menu</dd><dd class="tag">After pairing</dd></div><div data-needs="pair"><dt>Volume, power and channels</dt><dd>Without looking for the other remote</dd><dd class="tag">After pairing</dd></div><div data-needs="pair"><dt>Keyboard</dt><dd>Type on the phone, the text appears on the TV</dd><dd class="tag">After pairing</dd></div><div data-needs="pair"><dt>Voice</dt><dd>Speak a search instead of typing it</dd><dd class="tag">After pairing</dd></div><div data-needs="pair"><dt>Links</dt><dd>Paste a YouTube or web link to open it</dd><dd class="tag">After pairing</dd></div><div data-needs="pair"><dt>App buttons</dt><dd>Put your favorite TV apps under the pad</dd><dd class="tag">After pairing</dd></div><div data-needs="pair"><dt>Home screen shortcut</dt><dd>One tap on your phone's home screen opens the remote of one TV</dd><dd class="tag">After pairing</dd></div></dl></section>
+                <section class="group"><h3>Mouse</h3><dl><div data-needs="adb"><dt>Touchpad</dt><dd>A real pointer on the TV: move, click, scroll and drag</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>Speed</dt><dd>From 0.5 to 4 times, in Settings</dd><dd class="tag">ADB</dd></div></dl></section>
+                <section class="group"><h3>Play</h3><dl><div data-needs="pair"><dt>Google Cast</dt><dd>Send photos and videos to a Chromecast or a TV with Cast</dd><dd class="tag">After pairing</dd></div><div data-needs="adb"><dt>Photos</dt><dd>Zoom, move and turn them from the phone</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>Videos</dt><dd>Preview while you seek, speed, volume and picture size</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>Run in background</dt><dd>A bar in the app and a notification bring you back to the controls</dd><dd class="tag">ADB</dd></div></dl></section>
+                <section class="group"><h3>Mirror and sound</h3><dl><div data-needs="adb"><dt>Phone to TV</dt><dd>Screen, sound or both</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>TV to phone</dt><dd>Watch the TV on your phone and control it by touch</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>What is playing</dt><dd>The song from your phone with its cover, on the TV</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>Now playing on the TV</dt><dd>See and control what a TV app is playing, also from a notification</dd><dd class="tag">ADB</dd></div></dl></section>
+                <section class="group"><h3>TV</h3><dl><div data-needs="adb"><dt>Apps</dt><dd>Open, stop, install, save and uninstall</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>Files</dt><dd>Browse, upload, save, rename and delete</dd><dd class="tag">ADB</dd></div><div data-needs="adb"><dt>TV background</dt><dd>Six ready pairs of colors, or your own</dd><dd class="tag">ADB</dd></div></dl></section>
             </div>
         </section>
 
-        <!-- COMPATIBILITY SECTION -->
-        <section class="compatibility">
-            <div class="container">
-                <p class="compatibility-label">Works seamlessly with</p>
-                <div class="compatibility-logos">
-                    <div class="compat-badge">Android TV</div>
-                    <div class="compat-badge">Google TV</div>
-                    <div class="compat-badge">Chromecast</div>
-                    <div class="compat-badge">Smart TVs</div>
+        <section class="wide" id="how-it-works">
+            <div class="head"><h2>From download to couch in four steps</h2></div>
+            <ol class="shots">
+                <li><div class="shot icon"><img src="Data/App%20icon.png" alt="" loading="lazy" width="480" height="480"></div><h3>Install</h3><p>Download the app and join the same Wi-Fi as your TV</p></li>
+                <li><div class="shot"><img src="README%20-%20Data/Home%20Screen.png" alt="The app's list with a TV found on the network" loading="lazy" width="408" height="921"></div><h3>Find your TV</h3><p>The app looks for it by itself. Tap its name in the list</p></li>
+                <li><div class="shot"><img src="README%20-%20Data/Remote%20Paring%20Screen%20-%20APP.png" alt="Typing the pairing code in the app" loading="lazy" width="402" height="821"></div><h3>Pair</h3><p>Type the code that the TV shows. It is asked only once</p></li>
+                <li><div class="shot"><img src="README%20-%20Data/Tv%20Remote%20Screen.png" alt="The remote in the app" loading="lazy" width="490" height="964"></div><h3>Sit down</h3><p>The remote is ready, and next time it opens straight away</p></li>
+            </ol>
+            <div class="adb" id="adb">
+                <div>
+                    <h3>Unlock the rest with ADB</h3>
+                    <p>ADB is Android's own connection for developers. It stays on your network, and the TV asks before it lets your phone in</p>
                 </div>
+                <ol>
+                    <li>On the TV open <b>Settings</b>, then <b>About</b>, and press <b>Android TV OS build</b> seven times</li>
+                    <li>Go back, open <b>Developer options</b> and turn on <b>USB debugging</b>, and <b>Wireless debugging</b> if your TV has it</li>
+                    <li>Open the Mouse, Play or Mirror tab in the app and choose <b>Allow</b> on the TV</li>
+                </ol>
             </div>
         </section>
 
-        <!-- WHY CHOOSE US SECTION -->
-        <section id="why-choose-us" class="why-choose-us">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Why Choose TV Control Hub?</h2>
-                    <p class="section-subtitle">
-                        Built with your privacy and experience in mind
-                    </p>
-                </div>
-
-                <div class="benefits-grid">
-                    <div class="benefit-card fade-in">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                        </svg>
-                        <h3>100% Privacy-First</h3>
-                        <p>Works entirely on your local network. No data collection, no tracking, no cloud servers.</p>
-                    </div>
-
-                    <div class="benefit-card fade-in">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="8" r="7"></circle>
-                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-                        </svg>
-                        <h3>No Ads, Ever</h3>
-                        <p>Clean, distraction-free experience. We respect your time and attention.</p>
-                    </div>
-
-                    <div class="benefit-card fade-in">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                            <circle cx="8.5" cy="7" r="4"></circle>
-                            <polyline points="17 11 19 13 23 9"></polyline>
-                        </svg>
-                        <h3>No Login Required</h3>
-                        <p>Start using immediately. No account creation, no email verification needed.</p>
-                    </div>
-
-                    <div class="benefit-card fade-in">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z">
-                            </path>
-                            <line x1="7" y1="7" x2="7.01" y2="7"></line>
-                        </svg>
-                        <h3>Free Forever</h3>
-                        <p>All features included. No premium tiers, no hidden costs, no subscriptions.</p>
-                    </div>
-
-                    <div class="benefit-card fade-in">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="11" cy="11" r="8"></circle>
-                            <path d="m21 21-4.35-4.35"></path>
-                        </svg>
-                        <h3>Auto Discovery</h3>
-                        <p>Instantly finds all Android TVs and Cast devices on your network. Zero manual setup.</p>
-                    </div>
-
-                    <div class="benefit-card fade-in">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                        </svg>
-                        <h3>Lightning Fast</h3>
-                        <p>Instant response with optimized protocols. Zero lag, pure performance.</p>
-                    </div>
-                </div>
-
-
-            </div>
+        <section class="wide" id="why">
+            <div class="head"><h2>Made for your living room, not for your data</h2></div>
+            <dl class="why">
+                <div><dt>Stays at home</dt><dd>Phone and TV talk directly over your own network. There is no server in between</dd></div>
+                <div><dt>No ads</dt><dd>Nothing pops up between you and the pause button</dd></div>
+                <div><dt>No login</dt><dd>No account and no email. Install it and pair</dd></div>
+                <div><dt>Free</dt><dd>Every function on this page is included</dd></div>
+            </dl>
         </section>
 
-        <!-- HOW IT WORKS SECTION -->
-        <section id="how-it-works" class="how-to-use">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Get Started in Seconds</h2>
-                    <p class="section-subtitle">
-                        Four simple steps to full TV control
-                    </p>
-                </div>
-
-                <div class="steps-container">
-                    <div class="step fade-in">
-                        <div class="step-number">1</div>
-                        <div class="step-content">
-                            <h3 class="step-title">Install & Connect to Wi-Fi</h3>
-                            <p class="step-description">
-                                Download the app and ensure your device is on the same Wi-Fi network as your TV.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="step fade-in">
-                        <div class="step-number">2</div>
-                        <div class="step-content">
-                            <h3 class="step-title">Auto-Discover Your Devices</h3>
-                            <p class="step-description">
-                                The app automatically scans and displays all compatible TVs and Cast devices nearby.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="step fade-in">
-                        <div class="step-number">3</div>
-                        <div class="step-content">
-                            <h3 class="step-title">Pair Securely</h3>
-                            <p class="step-description">
-                                Tap your TV, enter the pairing code shown on screen, and establish a secure connection.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="step fade-in">
-                        <div class="step-number">4</div>
-                        <div class="step-content">
-                            <h3 class="step-title">Take Full Control</h3>
-                            <p class="step-description">
-                                Navigate, adjust volume, cast media, and enjoy seamless control from your phone.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- DOWNLOAD CTA -->
-        <section id="download" class="download-cta">
-            <div class="container">
-                <div class="cta-content fade-in">
-                    <h2>Start Controlling Your TV Today</h2>
-                    <p>Join thousands enjoying seamless, private TV control</p>
-                    <div class="cta-buttons">
-                        <a href="https://github.com/Shrey113/TV-Control-Hub/releases/latest/download/TV-Control-Hub.apk"
-                            class="btn btn-primary btn-large" target="_blank" rel="noopener noreferrer">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12,2C6.477,2 2,6.477 2,12c0,4.42 2.865,8.17 6.839,9.49 0.5,0.092 0.682,-0.217 0.682,-0.482 0,-0.237 -0.009,-0.866 -0.013,-1.7 -2.782,0.604 -3.369,-1.34 -3.369,-1.34 -0.454,-1.156 -1.11,-1.463 -1.11,-1.463 -0.908,-0.62 0.069,-0.608 0.069,-0.608 1.003,0.07 1.531,1.03 1.531,1.03 0.892,1.529 2.341,1.087 2.91,0.831 0.091,-0.646 0.349,-1.086 0.635,-1.336 -2.22,-0.253 -4.555,-1.11 -4.555,-4.943 0,-1.091 0.39,-1.984 1.029,-2.683 -0.103,-0.253 -0.446,-1.27 0.098,-2.647 0,0 0.84,-0.269 2.75,1.025A9.564,9.564 0,0,1 12,6.844c0.85,0.004 1.705,0.114 2.504,0.336 1.909,-1.294 2.747,-1.025 2.747,-1.025 0.546,1.377 0.203,2.394 0.1,2.647 0.64,0.699 1.028,1.592 1.028,2.683 0,3.842 -2.339,4.687 -4.566,4.935 0.359,0.309 0.678,0.919 0.678,1.852 0,1.336 -0.012,2.415 -0.012,2.743 0,0.267 0.18,0.578 0.688,0.481C19.138,20.167 22,16.42 22,12c0,-5.523 -4.477,-10 -10,-10Z" />
-                            </svg>
-                            Download on GitHub
-                        </a>
-                    </div>
-                </div>
-            </div>
-            </div>
-            </div>
-            </div>
+        <section class="get" id="download">
+            <img src="Data/App%20icon.png" alt="" width="96" height="96" loading="lazy">
+            <h2>Leave the old remote on the shelf</h2>
+            <a class="btn" href="https://github.com/Shrey113/TV-Control-Hub/releases/latest" data-download><span data-icon="download"></span>Download the app</a>
+            <p id="version">Free, for Android 8.0 or newer</p>
         </section>
     </main>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-main">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <img src="./Data/App%20icon.png" alt="TV Control Hub Logo" width="32" height="32"
-                            style="border-radius: 8px;">
-                        <span>TV Control Hub</span>
-                    </div>
-                    <p class="footer-description">
-                        One app for full control over every smart TV. Fast, secure, and privacy-first.
-                    </p>
-                </div>
-
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Product</h4>
-                        <a href="#why-choose-us">Why Choose Us</a>
-                        <a href="#how-it-works">How it Works</a>
-                        <a href="#download">Download</a>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="footer-bottom">
-                <p class="footer-text">
-                    © 2026 TV Control Hub. Built with Modern Android • Material Design 3 • Jetpack Compose
-                </p>
-                <a href="https://github.com/Shrey113" class="github-link" target="_blank" rel="noopener noreferrer">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M12,2C6.477,2 2,6.477 2,12c0,4.42 2.865,8.17 6.839,9.49 0.5,0.092 0.682,-0.217 0.682,-0.482 0,-0.237 -0.009,-0.866 -0.013,-1.7 -2.782,0.604 -3.369,-1.34 -3.369,-1.34 -0.454,-1.156 -1.11,-1.463 -1.11,-1.463 -0.908,-0.62 0.069,-0.608 0.069,-0.608 1.003,0.07 1.531,1.03 1.531,1.03 0.892,1.529 2.341,1.087 2.91,0.831 0.091,-0.646 0.349,-1.086 0.635,-1.336 -2.22,-0.253 -4.555,-1.11 -4.555,-4.943 0,-1.091 0.39,-1.984 1.029,-2.683 -0.103,-0.253 -0.446,-1.27 0.098,-2.647 0,0 0.84,-0.269 2.75,1.025A9.564,9.564 0,0,1 12,6.844c0.85,0.004 1.705,0.114 2.504,0.336 1.909,-1.294 2.747,-1.025 2.747,-1.025 0.546,1.377 0.203,2.394 0.1,2.647 0.64,0.699 1.028,1.592 1.028,2.683 0,3.842 -2.339,4.687 -4.566,4.935 0.359,0.309 0.678,0.919 0.678,1.852 0,1.336 -0.012,2.415 -0.012,2.743 0,0.267 0.18,0.578 0.688,0.481C19.138,20.167 22,16.42 22,12c0,-5.523 -4.477,-10 -10,-10Z" />
-                    </svg>
-                    Made with ❤️ by shrey113
-                </a>
-            </div>
-        </div>
+    <footer>
+        <p>© 2026 TV Control Hub, made by <a href="https://github.com/Shrey113" target="_blank" rel="noopener">shrey113</a></p>
+        <p><a href="#functions">Functions</a><a href="#how-it-works">How it works</a><a href="https://github.com/Shrey113/TV-Control-Hub/releases/latest" target="_blank" rel="noopener">Releases</a></p>
     </footer>
 
-    <!-- SCRIPTS -->
-    <script>
-        // Navbar scroll effect
-        const navbar = document.getElementById('navbar');
-        let lastScroll = 0;
-
-        window.addEventListener('scroll', () => {
-            const currentScroll = window.pageYOffset;
-
-            if (currentScroll > 100) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-
-            lastScroll = currentScroll;
-        });
-
-        // Mobile nav toggle
-        const navToggle = document.getElementById('navToggle');
-        const navLinks = document.getElementById('navLinks');
-
-        navToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            navToggle.classList.toggle('active');
-        });
-
-        // Close mobile nav on link click
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                navToggle.classList.remove('active');
-            });
-        });
-
-        // Intersection Observer for scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, observerOptions);
-
-        // Observe all fade-in elements
-        document.querySelectorAll('.fade-in').forEach(el => {
-            observer.observe(el);
-        });
-
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    const offset = 80; // Account for fixed navbar
-                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
-
-                    window.scrollTo({
-                        top: targetPosition,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-
-        // Add hover tilt effect to cards
-        const cards = document.querySelectorAll('.feature-card, .benefit-card');
-
-        cards.forEach(card => {
-            card.addEventListener('mousemove', (e) => {
-                const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-
-                const rotateX = (y - centerY) / 20;
-                const rotateY = (centerX - x) / 20;
-
-                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-8px)`;
-            });
-
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = '';
-            });
-        });
-        // Theme Toggle Logic
-        const themeToggle = document.getElementById('themeToggle');
-        const sunIcon = themeToggle.querySelector('.sun-icon');
-        const moonIcon = themeToggle.querySelector('.moon-icon');
-        const html = document.documentElement;
-
-        // Check for saved user preference, if any, on load
-        const savedTheme = localStorage.getItem('theme');
-        const systemAndSupportsDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-        // Initial Theme Setup
-        if (savedTheme === 'dark' || (!savedTheme && systemAndSupportsDark)) {
-            html.setAttribute('data-theme', 'dark');
-            updateIcons(true);
-        } else {
-            html.setAttribute('data-theme', 'light');
-            updateIcons(false);
-        }
-
-        // Toggle Event
-        themeToggle.addEventListener('click', () => {
-            const currentTheme = html.getAttribute('data-theme');
-            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-
-            html.setAttribute('data-theme', newTheme);
-            localStorage.setItem('theme', newTheme);
-            updateIcons(newTheme === 'dark');
-        });
-
-        function updateIcons(isDark) {
-            if (isDark) {
-                sunIcon.style.display = 'block';
-                moonIcon.style.display = 'none';
-            } else {
-                sunIcon.style.display = 'none';
-                moonIcon.style.display = 'block';
-            }
-        }
-    </script>
+    <script src="Data/three.min.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>
