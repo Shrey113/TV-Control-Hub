@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="README - Data/screens/banner.png" width="820" alt="TV Control Hub, your phone is the remote for your Android TV" />
+
 ### Transform your Android phone into a TV remote
 
 Control your Android TV or Google TV directly from your phone — simple, fast, and reliable.
@@ -61,26 +63,19 @@ No more searching for lost remotes — control everything directly from your pho
 
 ## Screenshots
 
-| Home Screen |
-|-------------|
-| <img src="README - Data/Home Screen.png" width="280" alt="TV Control Hub Home Screen" /> |
+| Remote | Photos and videos | Apps and media | Mouse |
+|:---:|:---:|:---:|:---:|
+| <img src="README - Data/screens/remote.png" width="200" alt="Remote with direction pad" /> | <img src="README - Data/screens/photos-and-videos.png" width="200" alt="Phone photo page with a picture showing on the TV" /> | <img src="README - Data/screens/apps-and-media.png" width="200" alt="App shortcuts, volume and playback buttons" /> | <img src="README - Data/screens/mouse.png" width="200" alt="Mouse touchpad" /> |
+| Direction pad, power, typing and voice | Tap one and it opens on the TV | App shortcuts, volume and playback | Drag to move, tap to click |
+| **TV apps** | **TV on your phone** | **Phone on the TV** | **Settings** |
+| <img src="README - Data/screens/tv-apps.png" width="200" alt="List of apps installed on the TV" /> | <img src="README - Data/screens/tv-on-phone.png" width="200" alt="TV screen shown on the phone" /> | <img src="README - Data/screens/mirror-phone.png" width="200" alt="Phone mirroring options" /> | <img src="README - Data/screens/settings.png" width="200" alt="App settings" /> |
+| Open, check or remove TV apps | See the TV screen on your phone | Mirror your screen, sound or both | Vibration, volume and mouse speed |
 
----
+### Connecting your TV
 
-### Pairing
-
-| App Pairing Screen | TV Pairing Screen |
-|--------------------|-------------------|
-| <img src="README - Data/Remote Paring Screen - APP.png" width="280" alt="App Pairing Screen" /> | <img src="README - Data/Remote Paring Screen - TV.png" width="480" alt="TV Pairing Code Screen" /> |
-| Start pairing from the app | Enter the code shown on the TV |
-
----
-
-### Control & Cast
-
-| Remote Control | Cast Media |
-|----------------|------------|
-| <img src="README - Data/Tv Remote Screen.png" width="300" alt="TV Remote Interface" /> | <img src="README - Data/Cast Screen.png" width="300" alt="Cast Media Screen" /> |
+| 1. Pick your TV | 2. Enter the code | The code on the TV |
+|:---:|:---:|:---:|
+| <img src="README - Data/Home Screen.png" width="220" alt="List of TVs found on the Wi-Fi" /> | <img src="README - Data/Remote Paring Screen - APP.png" width="220" alt="Pairing screen in the app" /> | <img src="README - Data/Remote Paring Screen - TV.png" width="380" alt="Pairing code on the TV" /> |
 
 ---
 
