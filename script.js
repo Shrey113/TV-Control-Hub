@@ -416,7 +416,7 @@ const SHEET = {
 };
 const PAIRED = ['pad', 'swipe', 'volume', 'type', 'voice', 'link', 'fav', 'shortcut', 'cast'];
 /* The rows of the list below, by their names */
-const ROWS = { 'Button pad and swipe pad': 'pad', 'Volume, power and channels': 'volume', Keyboard: 'type', Voice: 'voice', Links: 'link', 'App buttons': 'fav', 'Home screen shortcut': 'shortcut', Touchpad: 'move', Speed: 'speed', 'Google Cast': 'cast', Photos: 'photos', Videos: 'videos', 'Run in background': 'background', 'Phone to TV': 'phonetv', 'TV to phone': 'tvphone', 'What is playing': 'song', 'Now playing on the TV': 'nowplaying', Apps: 'open', Files: 'files', 'TV background': 'looks', 'Stays at home': 'find', 'No ads': 'videos', 'No login': 'pad', Free: 'looks' };
+const ROWS = { 'Button pad and swipe pad': 'pad', 'Volume, power and channels': 'volume', Keyboard: 'type', Voice: 'voice', Links: 'link', 'App buttons': 'fav', 'Home screen shortcut': 'shortcut', Touchpad: 'move', Speed: 'speed', 'Google Cast': 'cast', Photos: 'photos', Videos: 'videos', 'Run in background': 'background', 'Phone to TV': 'phonetv', 'TV to phone': 'tvphone', 'What is playing': 'song', 'Now playing on the TV': 'nowplaying', Apps: 'open', Files: 'files', 'TV background': 'looks', 'Stays at home': 'find', 'One small banner': 'videos', 'No login': 'pad', Free: 'looks' };
 
 /* ───────── the room */
 const stage = $('#stage'), host = $('#room');
