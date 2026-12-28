@@ -29,38 +29,6 @@ Control your Android TV or Google TV directly from your phone — simple, fast, 
 
 ---
 
-## About
-
-**TV Control Hub** is a free Android application that turns your smartphone into a complete remote control for Android TV and Google TV devices.  
-No more searching for lost remotes — control everything directly from your phone with a clean, modern interface.
-
----
-
-## Key Features
-
-- **Automatic Discovery & Auto-ADB**  
-  Instantly finds Android TVs on your Wi-Fi network and connects ADB automatically in the background.
-
-- **Complete Remote & Quick Switcher**  
-  Switch seamlessly between **Button D-Pad** and **Swipe Pad** from the 3-dot menu, plus volume, channels, voice input, and keyboard typing.
-
-- **Dedicated Mouse & Trackpad Tab**  
-  Smooth TV cursor control powered by the **TV Manager Controller** companion app with adjustable pointer speed.
-
-- **Live Now Playing & Media Controlling**  
-  Event-driven TV media sync (zero polling) with a **Mini Media Taskbar** across all tabs, an expandable **Full Bottom Sheet Player** with live seekbar, and **Phone Notification Controls** (Full Album Art or compact shaded card).
-
-- **TV Apps Manager**  
-  View installed Android TV launcher apps with real icons, launch apps, inspect app details, uninstall, or sideload APKs.
-
-- **Play on TV (Photos, Videos & Links)**  
-  Cast phone photos & videos directly to your TV with real-time pinch-zoom, pan, rotate, and video playback controls, or send web/YouTube links.
-
-- **Quick Access & One-Tap Refresh**  
-  Launch any TV instantly via home screen shortcuts, and refresh/reinstall TV companion dependencies in one tap from Settings.
-
----
-
 ## Screenshots
 
 | Remote | Photos and videos | Apps and media | Mouse |
@@ -76,6 +44,13 @@ No more searching for lost remotes — control everything directly from your pho
 | 1. Pick your TV | 2. Enter the code | The code on the TV |
 |:---:|:---:|:---:|
 | <img src="README - Data/Home Screen.png" width="220" alt="List of TVs found on the Wi-Fi" /> | <img src="README - Data/Remote Paring Screen - APP.png" width="220" alt="Pairing screen in the app" /> | <img src="README - Data/Remote Paring Screen - TV.png" width="380" alt="Pairing code on the TV" /> |
+
+---
+
+## About
+
+**TV Control Hub** is a free Android application that turns your smartphone into a complete remote control for Android TV and Google TV devices.  
+No more searching for lost remotes — control everything directly from your phone with a clean, modern interface.
 
 ---
 
@@ -132,6 +107,31 @@ No more searching for lost remotes — control everything directly from your pho
 **Quick Actions & Shortcuts**
 - Power, Home, Back, Voice Assistant, and **Refresh Dependency** in Settings
 - Add a home screen shortcut to launch your TV remote in one tap
+
+---
+
+## Key Features
+
+- **Automatic Discovery & Auto-ADB**  
+  Instantly finds Android TVs on your Wi-Fi network and connects ADB automatically in the background.
+
+- **Complete Remote & Quick Switcher**  
+  Switch seamlessly between **Button D-Pad** and **Swipe Pad** from the 3-dot menu, plus volume, channels, voice input, and keyboard typing.
+
+- **Dedicated Mouse & Trackpad Tab**  
+  Smooth TV cursor control powered by the **TV Manager Controller** companion app with adjustable pointer speed.
+
+- **Live Now Playing & Media Controlling**  
+  Event-driven TV media sync (zero polling) with a **Mini Media Taskbar** across all tabs, an expandable **Full Bottom Sheet Player** with live seekbar, and **Phone Notification Controls** (Full Album Art or compact shaded card).
+
+- **TV Apps Manager**  
+  View installed Android TV launcher apps with real icons, launch apps, inspect app details, uninstall, or sideload APKs.
+
+- **Play on TV (Photos, Videos & Links)**  
+  Cast phone photos & videos directly to your TV with real-time pinch-zoom, pan, rotate, and video playback controls, or send web/YouTube links.
+
+- **Quick Access & One-Tap Refresh**  
+  Launch any TV instantly via home screen shortcuts, and refresh/reinstall TV companion dependencies in one tap from Settings.
 
 ---
 
